@@ -15,7 +15,7 @@ e3972f7e94	vfaux/Plugin.cs	103	translate	P0	Easier Faux Hollows is not compatibl
 ca2ac6b8c3	vfaux/PluginWindow.cs	34	internal-id	-	Tabs			
 f0ce3fa71d	vfaux/PluginWindow.cs	36	translate	P1	Current game board		目前遊戲盤面	
 ab80d6bab4	vfaux/PluginWindow.cs	41	translate	P1	Debug board		除錯盤面	
-dc67500b5f	vfaux/PluginWindow.cs	43	translate	P1	Randomize!	!Randomize=隨機選擇#Addon:4831:0;Randomize=隨機#Addon:9062:0	隨機！	
+dc67500b5f	vfaux/PluginWindow.cs	43	translate	P1	Randomize!	!Randomize=隨機選擇#Addon:4831:0;Randomize=隨機#Addon:9062:0	隨機產生！	
 18c97b9a4d	vfaux/PluginWindow.cs	53	translate	P1	Reset tiles		重設格子	
 9dac24f81a	vfaux/PluginWindow.cs	62	preserve	-	P{0}			
 76bec1f64f	vfaux/PluginWindow.cs	79	translate	P1	Pattern not found!	!Not Found=不存在#OnlineStatus:9:6	找不到模式！	
