@@ -11,7 +11,7 @@ c7be2cb61b	vfaux/Plugin.cs	94	parser	-	FauxHollowsSolver
 e3972f7e94	vfaux/Plugin.cs	103	translate	P0	Easier Faux Hollows is not compatible with ezFauxHollows	!Faux Hollows=幻巧拼圖#Addon:11013:0	Easier Faux Hollows 與 ezFauxHollows 不相容	
 7c295020b8	vfaux/Plugin.cs	162	log	-	Unexpected tile state at {0}x{1}: bg={2}, icon={3}			
 3b65d7f999	vfaux/PluginWindow.cs	22	preserve	-	Easier Faux Hollows	!Faux Hollows=幻巧拼圖#Addon:11013:0		
-2d3811fabf	vfaux/PluginWindow.cs	32	translate	P1	Solver strategy: always find swords first	Dual Blades=雙劍#Addon:13564:0	求解策略：一律優先尋找雙劍	
+2d3811fabf	vfaux/PluginWindow.cs	32	translate	P1	Solver strategy: always find swords first	Dual Blades=雙劍#Addon:13564:0;!solver=求解器#glossary	求解策略：一律優先尋找雙劍	
 ca2ac6b8c3	vfaux/PluginWindow.cs	34	internal-id	-	Tabs			
 f0ce3fa71d	vfaux/PluginWindow.cs	36	translate	P1	Current game board		目前遊戲盤面	
 ab80d6bab4	vfaux/PluginWindow.cs	41	translate	P1	Debug board		除錯盤面	
@@ -23,5 +23,5 @@ dc67500b5f	vfaux/PluginWindow.cs	43	translate	P1	Randomize!	!Randomize=隨機選
 6a9a9037af	vfaux/PluginWindow.cs	100	preserve	-	{0} ({1}{2})			
 8efd86ea26	vfaux/PluginWindow.cs	100	preserve	-	*			
 befdce8e70	vfaux/PluginWindow.cs	100	preserve	-				
-330b8f0910	vfaux/vfaux.json	4	hardcoded	P0	Faux Hollows solver based on known patterns	Faux Hollows=幻巧拼圖#Addon:11013:0	基於已知模式的幻巧拼圖求解器	
-dff03e8672	vfaux/vfaux.json	5	hardcoded	P0	Based on ezFauxHollows, but uses known patterns instead of general-purpose solver.		基於 ezFauxHollows，但使用已知模式而非通用求解器。	
+330b8f0910	vfaux/vfaux.json	4	hardcoded	P0	Faux Hollows solver based on known patterns	Faux Hollows=幻巧拼圖#Addon:11013:0;solver=求解器#glossary	基於已知模式的幻巧拼圖求解器	
+dff03e8672	vfaux/vfaux.json	5	hardcoded	P0	Based on ezFauxHollows, but uses known patterns instead of general-purpose solver.	solver=求解器#glossary	基於 ezFauxHollows，但使用已知模式而非通用求解器。	
