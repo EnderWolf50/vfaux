@@ -8,4 +8,8 @@
    <PropertyGroup Condition="'$([System.Runtime.InteropServices.RuntimeInformation]::IsOSPlatform($([System.Runtime.InteropServices.OSPlatform]::Linux)))'">
     <DalamudLibPath>$(DALAMUD_HOME)/</DalamudLibPath>
   </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Localization\zh-TW.json" />
+  </ItemGroup>
 </Project>

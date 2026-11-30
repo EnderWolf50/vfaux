@@ -65,10 +65,11 @@ public sealed class Plugin : IDalamudPlugin
         CommandManager = commmandManager;
         NotificationManager = notificationManager;
         AddonLifecycle = addonLifecycle;
+        Loc.Init(DalamudPluginInterface);
 
         _wnd = new(_board, _solver);
         WindowSystem.AddWindow(_wnd);
-        CommandManager.AddHandler("/vfaux", new CommandInfo((_, _) => _wnd.IsOpen = true) { HelpMessage = "Show plugin window" });
+        CommandManager.AddHandler("/vfaux", new CommandInfo((_, _) => _wnd.IsOpen = true) { HelpMessage = Loc.T("Show plugin window") });
 
         AddonLifecycle.RegisterListener(AddonEvent.PreDraw, "WeeklyPuzzle", SyncWithGameState);
         DalamudPluginInterface.UiBuilder.Draw += WindowSystem.Draw;
@@ -85,6 +86,7 @@ public sealed class Plugin : IDalamudPlugin
         AddonLifecycle.UnregisterListener(SyncWithGameState);
         CommandManager.RemoveHandler("/vfaux");
         WindowSystem.RemoveAllWindows();
+        Loc.Dispose();
     }
 
     private void OnActivePluginsChanged(IActivePluginsChangedEventArgs args)
@@ -98,7 +100,7 @@ public sealed class Plugin : IDalamudPlugin
         NotificationManager.AddNotification(new()
         {
             Title = "Easier Faux Hollows",
-            Content = "Easier Faux Hollows is not compatible with ezFauxHollows",
+            Content = Loc.T("Easier Faux Hollows is not compatible with ezFauxHollows"),
             Type = Dalamud.Interface.ImGuiNotification.NotificationType.Error
         });
     }

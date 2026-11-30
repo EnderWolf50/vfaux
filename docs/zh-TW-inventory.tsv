@@ -1,0 +1,27 @@
+id	file	line	state	priority	en	terms	zh	note
+5fc74a917c	vfaux/BoardState.cs	58	log	-	Inconsistent tile pattern: {0}			
+bc89323ecd	vfaux/Plugin.cs	57	preserve	-	vfaux			
+b19dcac7da	vfaux/Plugin.cs	72	preserve	-	/vfaux			
+cf42ee2f81	vfaux/Plugin.cs	72	translate	P0	Show plugin window		顯示插件視窗	
+3ad7cd3e22	vfaux/Plugin.cs	74	preserve	-	WeeklyPuzzle			
+7bfac1831f	vfaux/Plugin.cs	79	parser	-	FauxHollowsSolver			
+e77476b207	vfaux/Plugin.cs	87	preserve	-	/vfaux			
+c7be2cb61b	vfaux/Plugin.cs	94	parser	-	FauxHollowsSolver			
+859c1aafae	vfaux/Plugin.cs	102	preserve	-	Easier Faux Hollows	!Faux Hollows=幻巧拼圖#Addon:11013:0		
+e3972f7e94	vfaux/Plugin.cs	103	translate	P0	Easier Faux Hollows is not compatible with ezFauxHollows	!Faux Hollows=幻巧拼圖#Addon:11013:0	Easier Faux Hollows 與 ezFauxHollows 不相容	
+7c295020b8	vfaux/Plugin.cs	162	log	-	Unexpected tile state at {0}x{1}: bg={2}, icon={3}			
+3b65d7f999	vfaux/PluginWindow.cs	22	preserve	-	Easier Faux Hollows	!Faux Hollows=幻巧拼圖#Addon:11013:0		
+2d3811fabf	vfaux/PluginWindow.cs	32	translate	P1	Solver strategy: always find swords first	Dual Blades=雙劍#Addon:13564:0	求解策略：一律優先尋找雙劍	
+ca2ac6b8c3	vfaux/PluginWindow.cs	34	internal-id	-	Tabs			
+f0ce3fa71d	vfaux/PluginWindow.cs	36	translate	P1	Current game board		目前遊戲盤面	
+ab80d6bab4	vfaux/PluginWindow.cs	41	translate	P1	Debug board		除錯盤面	
+dc67500b5f	vfaux/PluginWindow.cs	43	translate	P1	Randomize!	!Randomize=隨機選擇#Addon:4831:0;Randomize=隨機#Addon:9062:0	隨機！	
+18c97b9a4d	vfaux/PluginWindow.cs	53	translate	P1	Reset tiles		重設格子	
+9dac24f81a	vfaux/PluginWindow.cs	62	preserve	-	P{0}			
+76bec1f64f	vfaux/PluginWindow.cs	79	translate	P1	Pattern not found!	!Not Found=不存在#OnlineStatus:9:6	找不到模式！	
+1343d25bf6	vfaux/PluginWindow.cs	83	translate	P1	Current pattern: {0}		目前模式：{0}	
+6a9a9037af	vfaux/PluginWindow.cs	100	preserve	-	{0} ({1}{2})			
+8efd86ea26	vfaux/PluginWindow.cs	100	preserve	-	*			
+befdce8e70	vfaux/PluginWindow.cs	100	preserve	-				
+330b8f0910	vfaux/vfaux.json	4	hardcoded	P0	Faux Hollows solver based on known patterns	Faux Hollows=幻巧拼圖#Addon:11013:0	基於已知模式的幻巧拼圖求解器	
+dff03e8672	vfaux/vfaux.json	5	hardcoded	P0	Based on ezFauxHollows, but uses known patterns instead of general-purpose solver.		基於 ezFauxHollows，但使用已知模式而非通用求解器。	

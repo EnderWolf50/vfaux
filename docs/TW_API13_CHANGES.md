@@ -11,7 +11,7 @@
 
 ## Changes
 
-None. The branch is the upstream base unchanged.
+- Traditional Chinese (Taiwan) interface localization: added `vfaux/Loc.cs`, embedded `vfaux/Localization/zh-TW.json` (9 catalog entries) in `vfaux/vfaux.csproj`, recorded the string audit in `docs/zh-TW-inventory.tsv`, and wrapped player-facing UI/notification/command-help strings in `vfaux/Plugin.cs` and `vfaux/PluginWindow.cs` with `Loc.T`/`Loc.F` (active only when Dalamud's `UiLanguage == "tw"`, falling back to English otherwise). Hard-coded `Punchline` and `Description` in `vfaux/vfaux.json`.
 
 ## Build and package
 
@@ -41,6 +41,7 @@ Pending in the Taiwan client:
 - Load and reload `vfaux` (Easier Faux Hollows).
 - Open the plugin window with `/vfaux` and verify the Debug board and known-pattern tabs render cleanly.
 - Open the Faux Hollows (`WeeklyPuzzle`) addon in game and confirm `AddonWeeklyPuzzle->GameBoard[y][x].Button`, `UldManager.NodeList[3]` (background image), `UldManager.NodeList[6]` (icon image), tile `PartId`/`Rotation` decoding, and tile highlight colors (`AddRed`/`AddGreen`/`AddBlue`) work without `Unexpected tile state` or `Inconsistent tile pattern` log errors.
+- With Dalamud language set to `tw`, open `/vfaux` and verify the solver checkbox, board tabs, buttons, pattern status text, and `/vfaux` command help display in Traditional Chinese; then switch Dalamud to English and verify the window reverts to English.
 
 ## Rebase policy
 

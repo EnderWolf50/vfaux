@@ -1,8 +1,8 @@
 {
   "Author": "veyn",
   "Name": "Easier Faux Hollows",
-  "Punchline": "Faux Hollows solver based on known patterns",
-  "Description": "Based on ezFauxHollows, but uses known patterns instead of general-purpose solver.",
+  "Punchline": "基於已知模式的幻巧拼圖求解器",
+  "Description": "基於 ezFauxHollows，但使用已知模式而非通用求解器。",
   "InternalName": "vfaux",
   "ApplicableVersion": "any",
   "IconUrl": "https://raw.githubusercontent.com/awgil/vfaux/cc5a9c0564e07cc822b6f7617bd8983c82b8207f/icon.png"
