@@ -2,7 +2,7 @@ id	file	line	state	priority	en	terms	zh	note
 5fc74a917c	vfaux/BoardState.cs	58	log	-	Inconsistent tile pattern: {0}			
 bc89323ecd	vfaux/Plugin.cs	57	preserve	-	vfaux			
 b19dcac7da	vfaux/Plugin.cs	72	preserve	-	/vfaux			
-cf42ee2f81	vfaux/Plugin.cs	72	translate	P0	Show plugin window		顯示插件視窗	
+cf42ee2f81	vfaux/Plugin.cs	72	translate	P0	Show plugin window	plugin=插件#glossary	顯示插件視窗	
 3ad7cd3e22	vfaux/Plugin.cs	74	preserve	-	WeeklyPuzzle			
 7bfac1831f	vfaux/Plugin.cs	79	parser	-	FauxHollowsSolver			
 e77476b207	vfaux/Plugin.cs	87	preserve	-	/vfaux			
